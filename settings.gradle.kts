@@ -20,6 +20,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Chill Vibes"
+rootProject.name = "Crave_N_Have"
 include(":app")
  

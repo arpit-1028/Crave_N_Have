@@ -1,0 +1,9 @@
+package com.example.cravenhave.model
+
+data class MenuItems(
+    val foodName: String? = null,
+    val foodPrice: String? = null,
+    val foodDescription: String? = null,
+    val foodImage: String? = null,
+    val foodIngredients: String? = null,
+)

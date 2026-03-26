@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.chillvibes"
+    namespace = "com.example.cravenhave"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.chillvibes"
+        applicationId = "com.example.cravenhave"
         minSdk = 28
         targetSdk = 34
         versionCode = 1
